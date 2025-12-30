@@ -1,0 +1,5 @@
+{
+  "name": "Gurully Clone - Mock Test Platform",
+  "description": "A comprehensive mock test practice platform for PTE, IELTS, Duolingo, and CELPIP exams using Gemini AI for question generation and grading.",
+  "requestFramePermissions": []
+}
